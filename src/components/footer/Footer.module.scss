@@ -1,0 +1,101 @@
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  padding: 40px 30px 30px 30px;
+  margin-top: 120px;
+  gap: 10px;
+  width: 100%;
+  height: 330px;
+}
+.footer_text {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  h5 {
+    font-family: inter;
+    color: #000000;
+    font-weight: 700;
+    font-size: 16px;
+  }
+  a {
+    font-family: inter;
+    font-weight: 500;
+    color: #878484;
+    font-size: 14px;
+    text-decoration-line: none;
+  }
+  a:hover {
+    color: #a73afd;
+  }
+}
+.lis {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px 0 30px;
+  margin-top: -50px;
+  span {
+    font-family: inter;
+    font-size: 14px;
+    color: #878484;
+  }
+}
+.social_list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  gap: 8px;
+  a {
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 29px;
+    height: 29px;
+    background-color: #878484;
+  }
+}
+.vk {
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+
+  background-color: #878484;
+}
+
+.vk:hover {
+  background-color: blue;
+}
+.odn {
+  overflow: hidden;
+  display: flex;
+  border-radius: 8px;
+
+  justify-content: center;
+  align-items: center;
+  background-color: #878484;
+}
+
+.odn:hover {
+  background-color: orange;
+}
+.tg {
+  border-radius: 22px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #fff;
+}
+
+.tg:hover {
+  background-color: blue;
+}
+.up {
+  position: absolute;
+  margin-top: -8px;
+  margin-left: 20px;
+}
